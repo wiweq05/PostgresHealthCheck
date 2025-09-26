@@ -1,3 +1,6 @@
+# repo
+https://github.com/wiweq05/PostgresHealthCheck
+
 # Postgres Health Check Streamlit App
 
 A Streamlit web application for running PostgreSQL health check queries loaded from an Excel file.
