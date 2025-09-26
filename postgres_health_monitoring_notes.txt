@@ -1,0 +1,19 @@
+AWS Aurora PostgreSQL Tools
+
+
+Performance Insights 
+   * Load monitoring
+   * Top SQL queries
+   * Wait event analysis
+
+CloudWatch Database   
+   * Monitor and troubleshoot Amazon Aurora/ RDS databases at scale
+   * Monitor database fleet with pre-built, opinionated dashboards
+   * Database Insights dashboards display curated metrics and visualizations
+
+EXPLAIN Visualizers
+   * explain.dalibo.com https://explain.dalibo.com/
+   * PEV (Postgres Explain Visualizer) https://www.pgexplain.dev/
+   * pgMustard https://www.pgmustard.com/
+   * Depesz: https://explain.depesz.com/
+   * Comparison of features and use cases
